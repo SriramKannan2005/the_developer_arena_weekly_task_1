@@ -1,0 +1,15 @@
+# requirements.txt — Week 1 Personal Introduction Program
+#
+# This project uses only Python's built-in features.
+# No third-party packages are required.
+#
+# Python version: 3.8 or higher
+#
+# To verify your Python version, run:
+#   python --version
+#
+# To install Jupyter Notebook, run:
+#   pip install notebook
+#
+# To launch the notebook, run:
+#   open the notebook file  personal_intro.ipynb in visual studio code and click on the "Run" button for each cell to execute the code.
